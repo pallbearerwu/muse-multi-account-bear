@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "1.1.1",
+  "versionCode": 23,
+  "versionName": "1.1.2",
   "chunks": 3,
-  "notes": "设置界面改成右侧抽屉；更新下载加进度条。"
+  "notes": "设置界面右侧抽屉；更新下载进度条；修复更新检查缓存延迟。"
 }
