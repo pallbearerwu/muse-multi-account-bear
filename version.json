@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.1.4",
+  "versionCode": 26,
+  "versionName": "1.1.5",
   "chunks": 3,
   "notes": "菜单抽屉收窄并加入发起旁聊；更新进度条头像走路动画。"
 }
