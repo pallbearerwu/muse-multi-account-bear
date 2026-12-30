@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "1.1.5",
+  "versionCode": 27,
+  "versionName": "1.1.6",
   "chunks": 3,
-  "notes": "菜单抽屉收窄并加入发起旁聊；更新进度条头像走路动画。"
+  "notes": "菜单底部设置/搜索/旁聊一排；菜单不再盖住底部导航；设置可滑动。"
 }
