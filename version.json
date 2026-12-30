@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "2.0.0",
+  "versionCode": 39,
+  "versionName": "2.0.1",
   "chunks": 3,
-  "notes": "2.0.0：原生网页界面，修复更新检查。"
+  "notes": "更新进度条用当前账号的 Muse 形象，无头像用默认精灵。"
 }
