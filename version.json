@@ -1,5 +1,5 @@
 {
-  "versionCode": 37,
+  "versionCode": 38,
   "versionName": "2.0.0",
   "chunks": 3,
   "notes": "2.0.0：原生网页界面，修复更新检查。"
