@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "1.2.1",
+  "versionCode": 33,
+  "versionName": "1.2.2",
   "chunks": 3,
-  "notes": "设置行隐藏、设置页不叠底部栏；搜索/旁聊经原生侧边栏触发。"
+  "notes": "搜索/旁聊优先点可见的原生按钮；切回App也检查更新。"
 }
