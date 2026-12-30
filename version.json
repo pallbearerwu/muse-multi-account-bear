@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "1.2.2",
+  "versionCode": 34,
+  "versionName": "1.2.3",
   "chunks": 3,
-  "notes": "搜索/旁聊优先点可见的原生按钮；切回App也检查更新。"
+  "notes": "搜索聚焦原生搜索框；铅笔点旁聊旁的+新建旁聊。"
 }
