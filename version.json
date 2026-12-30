@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.9",
+  "versionCode": 21,
+  "versionName": "1.1.0",
   "chunks": 3,
-  "notes": "加入软件内自动检查更新。"
+  "notes": "右侧菜单改成原生式右侧抽屉，打开更顺滑。"
 }
