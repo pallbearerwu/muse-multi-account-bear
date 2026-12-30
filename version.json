@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.1.8",
+  "versionCode": 30,
+  "versionName": "1.1.9",
   "chunks": 3,
-  "notes": "诊断版：长按搜索框查看页面按钮清单。"
+  "notes": "按页面按钮清单准确接通设置/搜索/旁聊。"
 }
