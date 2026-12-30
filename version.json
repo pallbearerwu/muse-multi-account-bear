@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "1.1.7",
+  "versionCode": 29,
+  "versionName": "1.1.8",
   "chunks": 3,
-  "notes": "齿轮触发原生设置并删重复行；去掉悬浮箭头；搜索/旁聊触发修复。"
+  "notes": "诊断版：长按搜索框查看页面按钮清单。"
 }
