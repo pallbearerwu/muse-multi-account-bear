@@ -1,1 +1,3 @@
-# muse-multi-account-bear
+# Muse 多账号改版
+
+当前版本：2.0.0

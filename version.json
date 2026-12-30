@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "1.2.5",
+  "versionCode": 37,
+  "versionName": "2.0.0",
   "chunks": 3,
-  "notes": "加回中间返回账号栏的悬浮按钮。"
+  "notes": "2.0.0：原生网页界面，修复更新检查。"
 }
