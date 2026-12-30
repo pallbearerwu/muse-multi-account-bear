@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "1.1.3",
+  "versionCode": 25,
+  "versionName": "1.1.4",
   "chunks": 3,
-  "notes": "左上角按钮改为开关账号栏。"
+  "notes": "菜单抽屉收窄并加入发起旁聊；更新进度条头像走路动画。"
 }
