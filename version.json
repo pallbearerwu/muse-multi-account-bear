@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "1.2.4",
+  "versionCode": 36,
+  "versionName": "1.2.5",
   "chunks": 3,
-  "notes": "还原网页版原生界面；修复重复提示更新。"
+  "notes": "加回中间返回账号栏的悬浮按钮。"
 }
