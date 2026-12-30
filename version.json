@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.1.6",
+  "versionCode": 28,
+  "versionName": "1.1.7",
   "chunks": 3,
-  "notes": "菜单底部设置/搜索/旁聊一排；菜单不再盖住底部导航；设置可滑动。"
+  "notes": "齿轮触发原生设置并删重复行；去掉悬浮箭头；搜索/旁聊触发修复。"
 }
