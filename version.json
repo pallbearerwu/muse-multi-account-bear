@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "2.0.1",
+  "versionCode": 40,
+  "versionName": "2.0.2",
   "chunks": 3,
-  "notes": "更新进度条用当前账号的 Muse 形象，无头像用默认精灵。"
+  "notes": "修复删除账号闪退：先切换账号再清理，登录资料延后删除并兜底。"
 }
